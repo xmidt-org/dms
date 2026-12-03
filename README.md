@@ -1,9 +1,12 @@
 # dms
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/dms](https://github.com/rdkcentral/dms).
+> Please open issues and pull requests there.
+
 dms is a command-line dead man's switch that will trigger one or more actions unless postponed.
 
-[![Build Status](https://github.com/xmidt-org/dms/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/dms/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/dms/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/dms?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/dms/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/dms.svg)](https://github.com/xmidt-org/dms/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/dms)](https://pkg.go.dev/github.com/xmidt-org/dms)

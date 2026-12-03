@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/dms instead.
 module github.com/xmidt-org/dms
 
 go 1.26
